@@ -13,7 +13,8 @@ Init.init(this, logProxy);
 
 # Create task
 ```java
-Task task1 = new Task("task1") {
+// Create task named “task1”
+        Task task1 = new Task("task1") {
 
             @Override
             protected void start() {
