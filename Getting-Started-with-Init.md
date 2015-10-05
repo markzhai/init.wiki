@@ -1,10 +1,10 @@
 - [Init](#init)
 - [Create task](#create-task)
-- [Create Flow](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Create Flow)
-- [Add task to flow](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Add task to flow)
-- [Start flow](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Start flow)
-- [Get runtime status](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Get runtime status)
-- [Cancel flow](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Cancel flow)
+- [Create Flow](#create-flow)
+- [Add task to flow](#add-task-to-flow)
+- [Start flow](#start-flow)
+- [Get runtime status](#get-runtime-status)
+- [Cancel flow](#cancel-flow)
 
 # Init
 ```java
