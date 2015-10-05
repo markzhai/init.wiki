@@ -88,3 +88,18 @@ or add it to Init and start it somewhere else with flow name.
 Init.add(flow);
 Init.start("flow");
 ```
+
+# Get runtime status
+```java
+int status = Init.getFlow("flow").getTaskStatus("task1");
+```
+
+# Cancel flow
+use Flow object
+```java
+flow.cancel()
+```
+or from Init
+```java
+Init.cancel("flow");
+```
