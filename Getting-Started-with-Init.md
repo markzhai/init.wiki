@@ -1,5 +1,5 @@
-- [Init](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#init)
-- [Create task](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Create task)
+- [Init](#init)
+- [Create task](#create-task)
 - [Create Flow](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Create Flow)
 - [Add task to flow](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Add task to flow)
 - [Start flow](https://github.com/markzhai/init/wiki/Getting-Started-with-Init#Start flow)
